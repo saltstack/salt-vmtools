@@ -16,9 +16,9 @@ charset-normalizer==3.5.2
     # via requests
 distlib==0.4.4
     # via virtualenv
-filelock==4.2.9
+filelock==4.3.0
     # via
-    #   -r requirements/release.in
+    #   -r release.in
     #   python-discovery
     #   python-tools-scripts
     #   virtualenv
@@ -37,7 +37,7 @@ packaging==26.3
 platformdirs==4.14.5
     # via virtualenv
 pre-commit==4.7.0
-    # via -r requirements/release.in
+    # via -r release.in
 pydantic==2.14.3
     # via python-tools-scripts
 pydantic-core==2.50.4
@@ -47,7 +47,7 @@ pygments==2.21.0
 python-discovery==1.9.4
     # via virtualenv
 python-tools-scripts==0.20.5
-    # via -r requirements/release.in
+    # via -r release.in
 pyyaml==6.0.3
     # via pre-commit
 requests==2.34.2
@@ -63,9 +63,9 @@ typing-inspection==0.4.5
     # via pydantic
 urllib3==2.8.0
     # via
-    #   -r requirements/release.in
+    #   -r release.in
     #   requests
 virtualenv==21.15.5
     # via
-    #   -r requirements/release.in
+    #   -r release.in
     #   pre-commit
